@@ -19,7 +19,7 @@ function YrityksenKotisivu() {
             <img
               src="/IisiDuuni..png" // Viittaus public-kansioon
               alt="IisiDuuni Logo"
-              className="max-w-[320px] md:max-w-[320px] lg:max-w-[520px] xl:max-w-[620px] w-full object-contain items-center justify-center mx-auto"
+              className="max-w-[420px] md:max-w-[420px] lg:max-w-[520px] xl:max-w-[620px] w-full object-contain items-center justify-center mx-auto"
               style={{ height: 'auto' }}
             />
 
