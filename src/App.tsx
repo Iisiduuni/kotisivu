@@ -16,10 +16,11 @@ function YrityksenKotisivu() {
 
         <div className="relative z-10 max-w-7xl mx-auto w-full">
 
-            <img 
+            <img
               src="/IisiDuuni..png" // Viittaus public-kansioon
-              alt="IisiDuuni Logo" 
-              className="h-40 w-auto items-center justify-center mx-auto"
+              alt="IisiDuuni Logo"
+              className="max-w-[320px] md:max-w-[320px] lg:max-w-[520px] xl:max-w-[620px] w-full object-contain items-center justify-center mx-auto"
+              style={{ height: 'auto' }}
             />
 
 
