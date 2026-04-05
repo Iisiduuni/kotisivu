@@ -66,7 +66,7 @@ function YrityksenKotisivu() {
       </section>
 
       {/* Yhteydenotto-osio */}
-      <section className="bg-[#232b43] py-16 px-6 md:px-0">
+      <section className="bg-slate-900 py-16 px-6 md:px-0">
         <div className="max-w-xl mx-auto text-center">
           <h2 className="text-3xl font-bold text-white">Ota yhteyttä</h2>
           <p className="mb-4 text-lg text-gray-300">Kysy lisää palveluistamme tai pyydä tarjous – vastaamme saman päivän aikana!</p>
@@ -76,6 +76,46 @@ function YrityksenKotisivu() {
           </div>
         </div>
       </section>
+
+      {/* Alatunniste */}
+      <footer className="bg-slate-900 py-8 px-6 md:px-12 border-t border-slate-700">
+        <div className="max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+            {/* Osoite */}
+            <div>
+              <div className="text-lg mb-2 text-gray-400">📍</div>
+              <h3 className="text-gray-200 font-semibold mb-1 text-sm">Osoite</h3>
+              <p className="text-gray-400 text-xs">
+                Kalliokielontie 18 A 4<br/>
+                94400 Keminmaa
+              </p>
+            </div>
+
+            {/* Yhteystiedot */}
+            <div>
+              <div className="text-lg mb-2 text-gray-400">📞</div>
+              <h3 className="text-gray-200 font-semibold mb-1 text-sm">Yhteystiedot</h3>
+              <p className="text-gray-400 text-xs mb-1">
+                <a href="tel:+358503631512" className="hover:text-gray-200 transition-colors">0503631512</a>
+              </p>
+              <p className="text-gray-400 text-xs">
+                <a href="mailto:info@iisiduuni.fi" className="hover:text-gray-200 transition-colors">info@iisiduuni.fi</a>
+              </p>
+            </div>
+
+            {/* Y-tunnus */}
+            <div>
+              <div className="text-lg mb-2 text-gray-400">🏢</div>
+              <h3 className="text-gray-200 font-semibold mb-1 text-sm">Y-tunnus</h3>
+              <p className="text-gray-400 text-xs font-mono">3135307-9</p>
+            </div>
+          </div>
+
+          <div className="border-t border-slate-700 mt-6 pt-4 text-center">
+            <p className="text-gray-500 text-xs">© 2026 IisiDuuni. Kaikki oikeudet pidätetään.</p>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
