@@ -43,11 +43,11 @@ function YrityksenKotisivu() {
 
         </div>
       </header>
-      <section className="bg-slate-900 py-20 px-6 md:px-12">
+      <section className="bg-slate-900  px-6 md:px-12">
         <div className="max-w-7xl mx-auto">
           {/* Otsikko ja lyhyt kuvaus */}
           <div className="text-center mb-10">
-            <h2 className="text-5xl font-extrabold mb-4 text-white">Palvelut</h2>
+            <h2 className="text-5xl font-extrabold mb-4 mt-10 text-white">Palvelut</h2>
             <p className="text-lg text-gray-300 max-w-2xl mx-auto">
               Tarjoamme yrityksille laadukkaita ohjelmointipalveluita, moderneja tekoälyratkaisuja sekä jatkuvaa tukea – kaikki saman katon alta. Palvelumme räätälöidään aina asiakkaan tarpeisiin.
             </p>
@@ -66,13 +66,51 @@ function YrityksenKotisivu() {
       </section>
 
       {/* Yhteydenotto-osio */}
-      <section className="bg-[#232b43] py-16 px-6 md:px-0">
+      <section className="bg-[#232b43] mt-15 py-16 px-6 md:px-0">
         <div className="max-w-xl mx-auto text-center">
           <h2 className="text-3xl font-bold text-white">Ota yhteyttä</h2>
           <p className="mb-4 text-lg text-gray-300">Kysy lisää palveluistamme tai pyydä tarjous – vastaamme saman päivän aikana!</p>
           <div className="flex flex-col md:flex-row gap-6 justify-center items-center">
             <a href="tel:+358503631512" className="bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-8 rounded-lg text-lg transition-colors duration-200 w-full md:w-auto text-center">Soita: 0503631512</a>
             <a href="mailto:info@iisiduuni.fi" className="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-lg text-lg transition-colors duration-200 w-full md:w-auto text-center">Lähetä sähköpostia</a>
+          </div>
+        </div>
+      </section>
+
+      {/* Tech stack -osio */}
+      <section className="py-16 px-6 md:px-0">
+        <div className="max-w-3xl mx-auto text-center">
+          <h2 className="text-3xl font-extrabold text-white mb-8 tracking-tight">Käyttämämme teknologiat</h2>
+          <p className="text-gray-300 mb-10 text-lg">Rakennamme ratkaisut alan johtavilla teknologioilla, jotka takaavat laadun, suorituskyvyn ja skaalautuvuuden.</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 justify-center">
+            <div className="bg-[#f7df1e] shadow-lg rounded-xl p-6 flex flex-col items-center transition-transform hover:scale-105">
+              <span className="text-black text-2xl font-bold mb-2">JavaScript</span>
+              <span className="text-black text-sm text-center">Monipuolinen teknologia moderneihin verkkosovelluksiin ja toimiviin käyttöliittymiin.</span>
+            </div>
+            <div className="bg-[#3178c6] shadow-lg rounded-xl p-6 flex flex-col items-center transition-transform hover:scale-105">
+              <span className="text-white text-2xl font-bold mb-2">TypeScript</span>
+              <span className="text-white text-sm text-center">Tuo kehitykseen selkeyttä, ennakoitavuutta ja parempaa ylläpidettävyyttä.</span>
+            </div>
+            <div className="bg-[#61dafb] shadow-lg rounded-xl p-6 flex flex-col items-center transition-transform hover:scale-105">
+              <span className="text-black text-2xl font-bold mb-2">React</span>
+              <span className="text-black text-sm text-center">Rakennamme nopeita, skaalautuvia ja käyttäjäystävällisiä käyttöliittymäkokonaisuuksia.</span>
+            </div>
+            <div className="bg-[#02569b] shadow-lg rounded-xl p-6 flex flex-col items-center transition-transform hover:scale-105">
+              <span className="text-white text-2xl font-bold mb-2">Flutter</span>
+              <span className="text-white text-sm text-center">Tehokas valinta näyttäviin mobiili- ja monialustaisiin sovelluksiin yhdellä koodipohjalla.</span>
+            </div>
+            <div className="bg-[#336791] shadow-lg rounded-xl p-6 flex flex-col items-center transition-transform hover:scale-105">
+              <span className="text-white text-2xl font-bold mb-2">PostgreSQL</span>
+              <span className="text-white text-sm text-center">Luotettava tietokantaratkaisu, joka tukee vaativia ja kasvavia liiketoimintasovelluksia.</span>
+            </div>
+            <div className="bg-[#3b4652] shadow-lg rounded-xl p-6 flex flex-col items-center transition-transform hover:scale-105">
+              <span className="text-[#00add8] text-2xl font-bold mb-2">Golang</span>
+              <span className="text-white text-sm text-center">Sopii erinomaisesti suorituskykyisiin taustajärjestelmiin ja skaalautuviin API-ratkaisuihin.</span>
+            </div>
+            <div className="bg-[#393939] shadow-lg rounded-xl p-6 flex flex-col items-center transition-transform hover:scale-105 md:col-start-2">
+              <span className="text-[#8cc84b] text-2xl font-bold mb-2">Node.js</span>
+              <span className="text-white text-sm text-center">Nopea ja joustava vaihtoehto palvelinlogiikkaan, integraatioihin ja API-kehitykseen.</span>
+            </div>
           </div>
         </div>
       </section>
