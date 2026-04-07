@@ -66,8 +66,8 @@ function YrityksenKotisivu() {
       </section>
 
       {/* Yhteydenotto-osio */}
-      <section className="bg-[#232b43] mt-15 py-16 px-6 md:px-0">
-        <div className="max-w-xl mx-auto text-center">
+      <section className="mt-15 px-6 py-1 md:px-12">
+        <div className="mx-auto max-w-4xl rounded-3xl bg-[#232b43] px-6 py-12 text-center shadow-[0_24px_80px_rgba(15,23,42,0.35)] md:px-10">
           <h2 className="text-3xl font-bold text-white">Ota yhteyttä</h2>
           <p className="mb-4 text-lg text-gray-300">Kysy lisää palveluistamme tai pyydä tarjous – vastaamme saman päivän aikana!</p>
           <div className="flex flex-col md:flex-row gap-6 justify-center items-center">
@@ -78,7 +78,7 @@ function YrityksenKotisivu() {
       </section>
 
       {/* Tech stack -osio */}
-      <section className="py-16 px-6 md:px-0">
+      <section className="py-10 px-6 md:px-0">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-extrabold text-white mb-8 tracking-tight">Käyttämämme teknologiat</h2>
           <p className="text-gray-300 mb-10 text-lg">Rakennamme ratkaisut alan johtavilla teknologioilla, jotka takaavat laadun, suorituskyvyn ja skaalautuvuuden.</p>
@@ -114,6 +114,24 @@ function YrityksenKotisivu() {
           </div>
         </div>
       </section>
+
+      <footer className="border-t border-white/10 bg-slate-950 px-6 py-10">
+        <div className="mx-auto grid max-w-5xl gap-8 text-center md:grid-cols-3">
+          <div>
+            <p className="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-slate-400">IisiDuuni</p>
+            <p className="text-lg font-semibold text-white">Y-tunnus 3135307-9</p>
+          </div>
+          <div>
+            <p className="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-slate-400">Yhteystiedot</p>
+            <a href="mailto:info@iisiduuni.fi" className="block text-lg text-white transition-colors duration-200 hover:text-cyan-300">info@iisiduuni.fi</a>
+          </div>
+          <div>
+            <p className="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-slate-400">Osoite</p>
+            <p className="text-lg text-white">Kalliokielontie 18 A 4</p>
+            <p className="text-lg text-white">94400 Keminmaa</p>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
