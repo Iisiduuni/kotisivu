@@ -13,22 +13,22 @@ import {
 const techStack = [
   {
     name: 'JavaScript',
-    description: 'Monipuolinen teknologia moderneihin verkkosovelluksiin ja toimiviin käyttöliittymiin.',
-    cardClassName: 'border border-[#f7df1e]/30 bg-[#2a2408] text-[#f7df1e] shadow-[0_20px_50px_rgba(247,223,30,0.12)]',
+    description: 'Monipuolinen teknologia \nmoderneihin verkkosovelluksiin ja toimiviin käyttöliittymiin.',
+    cardClassName: 'whitespace-pre-line border border-[#f7df1e]/30 bg-[#2a2408] text-[#f7df1e] shadow-[0_20px_50px_rgba(247,223,30,0.12)]',
     descriptionClassName: 'text-[#fff6bf]',
     Icon: SiJavascript,
   },
   {
     name: 'TypeScript',
-    description: 'Tuo kehitykseen selkeyttä, ennakoitavuutta ja parempaa ylläpidettävyyttä.',
-    cardClassName: 'border border-[#3178c6]/30 bg-[#0d223a] text-[#5eb3ff] shadow-[0_20px_50px_rgba(49,120,198,0.14)]',
+    description: 'Tuo kehitykseen selkeyttä,\nennakoitavuutta ja parempaa ylläpidettävyyttä.',
+    cardClassName: 'whitespace-pre-line border border-[#3178c6]/30 bg-[#0d223a] text-[#5eb3ff] shadow-[0_20px_50px_rgba(49,120,198,0.14)]',
     descriptionClassName: 'text-[#d7ebff]',
     Icon: SiTypescript,
   },
   {
     name: 'React',
-    description: 'Rakennamme nopeita, skaalautuvia ja käyttäjäystävällisiä käyttöliittymiä.',
-    cardClassName: 'border border-[#61dafb]/30 bg-[#0a222a] text-[#7ee6ff] shadow-[0_20px_50px_rgba(97,218,251,0.14)]',
+    description: 'Rakennamme nopeita,\nskaalautuvia ja käyttäjäystävällisiä käyttöliittymiä.',
+    cardClassName: 'whitespace-pre-line border border-[#61dafb]/30 bg-[#0a222a] text-[#7ee6ff] shadow-[0_20px_50px_rgba(97,218,251,0.14)]',
     descriptionClassName: 'text-[#d5f8ff]',
     Icon: SiReact,
   },
