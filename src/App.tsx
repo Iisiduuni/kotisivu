@@ -1,5 +1,66 @@
 import ServiceCard from './ServiceCard';
 import { services } from './services';
+import {
+  SiFlutter,
+  SiJavascript,
+  SiNodedotjs,
+  SiPostgresql,
+  SiReact,
+  SiTypescript,
+  SiGo,
+} from 'react-icons/si';
+
+const techStack = [
+  {
+    name: 'JavaScript',
+    description: 'Monipuolinen teknologia moderneihin verkkosovelluksiin ja toimiviin käyttöliittymiin.',
+    cardClassName: 'border border-[#f7df1e]/30 bg-[#2a2408] text-[#f7df1e] shadow-[0_20px_50px_rgba(247,223,30,0.12)]',
+    descriptionClassName: 'text-[#fff6bf]',
+    Icon: SiJavascript,
+  },
+  {
+    name: 'TypeScript',
+    description: 'Tuo kehitykseen selkeyttä, ennakoitavuutta ja parempaa ylläpidettävyyttä.',
+    cardClassName: 'border border-[#3178c6]/30 bg-[#0d223a] text-[#5eb3ff] shadow-[0_20px_50px_rgba(49,120,198,0.14)]',
+    descriptionClassName: 'text-[#d7ebff]',
+    Icon: SiTypescript,
+  },
+  {
+    name: 'React',
+    description: 'Rakennamme nopeita, skaalautuvia ja käyttäjäystävällisiä käyttöliittymiä.',
+    cardClassName: 'border border-[#61dafb]/30 bg-[#0a222a] text-[#7ee6ff] shadow-[0_20px_50px_rgba(97,218,251,0.14)]',
+    descriptionClassName: 'text-[#d5f8ff]',
+    Icon: SiReact,
+  },
+  {
+    name: 'Flutter',
+    description: 'Tehokas valinta näyttäviin mobiili- ja monialustaisiin sovelluksiin yhdellä koodipohjalla.',
+    cardClassName: 'border border-[#42a5f5]/30 bg-[#0c2032] text-[#6fc3ff] shadow-[0_20px_50px_rgba(66,165,245,0.14)]',
+    descriptionClassName: 'text-[#d9efff]',
+    Icon: SiFlutter,
+  },
+  {
+    name: 'PostgreSQL',
+    description: 'Luotettava \ntietokantaratkaisu vaativiin ja \nkasvaviin liiketoimintasovelluksiin.',
+    cardClassName: 'border border-[#336791]/30 bg-[#111f2d] text-[#78b4e5] shadow-[0_20px_50px_rgba(51,103,145,0.14)]',
+    descriptionClassName: 'text-[#dbefff]',
+    Icon: SiPostgresql,
+  },
+  {
+    name: 'Golang',
+    description: 'Sopii erinomaisesti suorituskykyisiin taustajärjestelmiin ja skaalautuviin API-ratkaisuihin.',
+    cardClassName: 'border border-[#00add8]/30 bg-[#0b1d24] text-[#54d7ff] shadow-[0_20px_50px_rgba(0,173,216,0.14)]',
+    descriptionClassName: 'text-[#d6f8ff]',
+    Icon: SiGo,
+  },
+  {
+    name: 'Node.js',
+    description: 'Nopea ja joustava vaihtoehto palvelinlogiikkaan, integraatioihin ja API-kehitykseen.',
+    cardClassName: 'border border-[#8cc84b]/30 bg-[#17200f] text-[#9de15a] shadow-[0_20px_50px_rgba(140,200,75,0.14)]',
+    descriptionClassName: 'text-[#ebffd4]',
+    Icon: SiNodedotjs,
+  },
+];
 
 function YrityksenKotisivu() {
 
@@ -79,38 +140,22 @@ function YrityksenKotisivu() {
 
       {/* Tech stack -osio */}
       <section className="py-10 px-6 md:px-0">
-        <div className="max-w-3xl mx-auto text-center">
+        <div className="max-w-[1320px] mx-auto text-center">
           <h2 className="text-3xl font-extrabold text-white mb-8 tracking-tight">Käyttämämme teknologiat</h2>
-          <p className="text-gray-300 mb-10 text-lg">Rakennamme ratkaisut alan johtavilla teknologioilla, jotka takaavat laadun, suorituskyvyn ja skaalautuvuuden.</p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 justify-center">
-            <div className="bg-[#f7df1e] shadow-lg rounded-xl p-6 flex flex-col items-center transition-transform hover:scale-105">
-              <span className="text-black text-2xl font-bold mb-2">JavaScript</span>
-              <span className="text-black text-sm text-center">Monipuolinen teknologia moderneihin verkkosovelluksiin ja toimiviin käyttöliittymiin.</span>
-            </div>
-            <div className="bg-[#3178c6] shadow-lg rounded-xl p-6 flex flex-col items-center transition-transform hover:scale-105">
-              <span className="text-white text-2xl font-bold mb-2">TypeScript</span>
-              <span className="text-white text-sm text-center">Tuo kehitykseen selkeyttä, ennakoitavuutta ja parempaa ylläpidettävyyttä.</span>
-            </div>
-            <div className="bg-[#61dafb] shadow-lg rounded-xl p-6 flex flex-col items-center transition-transform hover:scale-105">
-              <span className="text-black text-2xl font-bold mb-2">React</span>
-              <span className="text-black text-sm text-center">Rakennamme nopeita, skaalautuvia ja käyttäjäystävällisiä käyttöliittymäkokonaisuuksia.</span>
-            </div>
-            <div className="bg-[#02569b] shadow-lg rounded-xl p-6 flex flex-col items-center transition-transform hover:scale-105">
-              <span className="text-white text-2xl font-bold mb-2">Flutter</span>
-              <span className="text-white text-sm text-center">Tehokas valinta näyttäviin mobiili- ja monialustaisiin sovelluksiin yhdellä koodipohjalla.</span>
-            </div>
-            <div className="bg-[#336791] shadow-lg rounded-xl p-6 flex flex-col items-center transition-transform hover:scale-105">
-              <span className="text-white text-2xl font-bold mb-2">PostgreSQL</span>
-              <span className="text-white text-sm text-center">Luotettava tietokantaratkaisu, joka tukee vaativia ja kasvavia liiketoimintasovelluksia.</span>
-            </div>
-            <div className="bg-[#3b4652] shadow-lg rounded-xl p-6 flex flex-col items-center transition-transform hover:scale-105">
-              <span className="text-[#00add8] text-2xl font-bold mb-2">Golang</span>
-              <span className="text-white text-sm text-center">Sopii erinomaisesti suorituskykyisiin taustajärjestelmiin ja skaalautuviin API-ratkaisuihin.</span>
-            </div>
-            <div className="bg-[#393939] shadow-lg rounded-xl p-6 flex flex-col items-center transition-transform hover:scale-105 md:col-start-2">
-              <span className="text-[#8cc84b] text-2xl font-bold mb-2">Node.js</span>
-              <span className="text-white text-sm text-center">Nopea ja joustava vaihtoehto palvelinlogiikkaan, integraatioihin ja API-kehitykseen.</span>
-            </div>
+          <p className="text-gray-300 mb-10 text-lg max-w-3xl mx-auto">Rakennamme ratkaisut alan johtavilla teknologioilla, jotka takaavat laadun, suorituskyvyn ja skaalautuvuuden.</p>
+          <div className="flex flex-wrap lg:flex-nowrap gap-3 sm:gap-4 justify-center items-stretch">
+            {techStack.map(({ name, description, cardClassName, descriptionClassName, Icon }) => (
+              <div
+                key={name}
+                className={`w-[min(100%,240px)] sm:w-[calc(50%-0.5rem)] lg:w-[156px] lg:min-w-[156px] min-h-[280px] sm:min-h-[320px] lg:h-[360px] rounded-2xl px-3 py-5 sm:px-4 sm:py-6 flex flex-col items-center min-w-0 overflow-hidden transition-transform duration-200 hover:-translate-y-1 hover:scale-[1.02] ${cardClassName}`}
+              >
+                <div className="mb-4 flex h-14 w-14 sm:mb-5 sm:h-16 sm:w-16 items-center justify-center rounded-2xl bg-black/15 ring-1 ring-white/10">
+                  <Icon className="h-8 w-8 sm:h-9 sm:w-9" aria-hidden="true" />
+                </div>
+                <span className="mb-3 min-h-[48px] sm:min-h-[56px] flex items-center justify-center text-center text-[0.95rem] sm:text-[1.05rem] leading-5 sm:leading-6 font-bold">{name}</span>
+                <span className={`block flex-1 whitespace-pre-line text-[0.84rem] sm:text-[0.9rem] text-center leading-5 sm:leading-6 break-normal [overflow-wrap:anywhere] hyphens-auto ${descriptionClassName}`}>{description}</span>
+              </div>
+            ))}
           </div>
         </div>
       </section>
