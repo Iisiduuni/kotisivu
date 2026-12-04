@@ -116,7 +116,7 @@ function YrityksenKotisivu() {
           </div>
 
           {/* Palvelukortit */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {services.map((service, index) => (
               <ServiceCard
                 key={index}
@@ -173,7 +173,7 @@ function YrityksenKotisivu() {
           </div>
           <div>
             <p className="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-slate-400">Osoite</p>
-            <p className="text-lg text-white">Kalliokielontie 18 A 4</p>
+            <p className="text-lg text-white">Järventaustantie 30 A1</p>
             <p className="text-lg text-white">94400 Keminmaa</p>
           </div>
         </div>

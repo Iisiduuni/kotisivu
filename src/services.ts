@@ -28,4 +28,15 @@ export const services: Service[] = [
     ],
     link: "#tekoalyratkaisut",
   },
+  {
+    title: "Räätälöidyt kotisivut",
+    description: "Suunnittelemme ja toteutamme yrityksellesi yksilölliset, toimivat ja eri laitteille mukautuvat kotisivut.",
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2070&auto=format&fit=crop",
+    features: [
+      "Yrityksesi näköinen ulkoasu",
+      "Toimii puhelimella ja tietokoneella",
+      "Toteutus tarpeidesi mukaan",
+    ],
+    link: "#kotisivut",
+  },
 ];
